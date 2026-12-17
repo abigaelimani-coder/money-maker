@@ -1,0 +1,45 @@
+#autoBtn:hover {
+    background-color: #e0a800;
+}
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #121212;
+    color: white;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#moneyBtn {
+    background-color: #28a745;
+    color: white;
+}
+
+#moneyBtn:hover {
+    background-color: #218838;
+}
+
+#autoBtn {
+    background-color: #ffc107;
+    color: black;
+}
+button:disabled {
+    background-color: #555;
+    color: #999;
+    cursor: not-allowed;
+}
